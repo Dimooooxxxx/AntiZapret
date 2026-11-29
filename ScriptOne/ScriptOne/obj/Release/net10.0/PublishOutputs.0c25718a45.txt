@@ -1,0 +1,5 @@
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\publish\ScriptOne.exe
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\publish\ScriptOne.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\publish\ScriptOne.deps.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\publish\ScriptOne.runtimeconfig.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\publish\ScriptOne.pdb

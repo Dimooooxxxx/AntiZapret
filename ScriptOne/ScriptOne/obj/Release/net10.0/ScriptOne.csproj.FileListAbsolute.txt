@@ -1,0 +1,15 @@
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\ScriptOne.exe
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\ScriptOne.deps.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\ScriptOne.runtimeconfig.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\ScriptOne.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\bin\Release\net10.0\ScriptOne.pdb
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.AssemblyInfoInputs.cache
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.AssemblyInfo.cs
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.csproj.CoreCompileInputs.cache
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\refint\ScriptOne.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.pdb
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.genruntimeconfig.cache
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ref\ScriptOne.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptOne\ScriptOne\obj\Release\net10.0\ScriptOne.csproj.Up2Date

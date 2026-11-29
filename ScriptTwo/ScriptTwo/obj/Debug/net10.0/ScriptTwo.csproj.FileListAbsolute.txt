@@ -1,0 +1,15 @@
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Debug\net10.0\ScriptTwo.exe
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Debug\net10.0\ScriptTwo.deps.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Debug\net10.0\ScriptTwo.runtimeconfig.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Debug\net10.0\ScriptTwo.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Debug\net10.0\ScriptTwo.pdb
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.AssemblyInfoInputs.cache
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.AssemblyInfo.cs
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.csproj.CoreCompileInputs.cache
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\refint\ScriptTwo.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.pdb
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.genruntimeconfig.cache
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ref\ScriptTwo.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\obj\Debug\net10.0\ScriptTwo.csproj.Up2Date

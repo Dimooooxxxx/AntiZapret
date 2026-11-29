@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rasso\\source\\repos\\AntiZapret\\ScriptTwo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8920B702-67C7-402E-9382-0E87275394F3}|ScriptTwo\\ScriptTwo.csproj|c:\\users\\rasso\\source\\repos\\antizapret\\scripttwo\\scripttwo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8920B702-67C7-402E-9382-0E87275394F3}|ScriptTwo\\ScriptTwo.csproj|solutionrelative:scripttwo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rasso\\source\\repos\\AntiZapret\\ScriptTwo\\ScriptTwo\\Program.cs",
+              "RelativeDocumentMoniker": "ScriptTwo\\Program.cs",
+              "ToolTip": "C:\\Users\\rasso\\source\\repos\\AntiZapret\\ScriptTwo\\ScriptTwo\\Program.cs",
+              "RelativeToolTip": "ScriptTwo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T08:37:15.412Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

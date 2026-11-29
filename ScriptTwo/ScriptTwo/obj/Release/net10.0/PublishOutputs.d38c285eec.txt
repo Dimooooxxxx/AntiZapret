@@ -1,0 +1,5 @@
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Release\net10.0\publish\ScriptTwo.exe
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Release\net10.0\publish\ScriptTwo.dll
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Release\net10.0\publish\ScriptTwo.deps.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Release\net10.0\publish\ScriptTwo.runtimeconfig.json
+C:\Users\rasso\source\repos\AntiZapret\ScriptTwo\ScriptTwo\bin\Release\net10.0\publish\ScriptTwo.pdb
